@@ -1,1 +1,13 @@
 run = "uvicorn main:app --host 0.0.0.0 --port 8000"
+
+[packager]
+language = "python3"
+
+[languages.python3]
+pattern = "**/*.py"
+
+[languages.python3.languageServer]
+start = "pylsp --check-parent-process"
+
+[[ports]]
+localPort = 8000
